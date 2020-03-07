@@ -12,7 +12,7 @@ Interactive command creators are custom windows that can be accessed by selectin
 
 -Add a `GuiElements` variable to the class (see below for more information)
 
-### The `GuiElements` variable
+## The `GuiElements` variable
 
 Type: Two-dimensional `GuiElement` array (`GuiElement[][]`)
 
