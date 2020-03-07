@@ -34,7 +34,7 @@ An image
 | Argument | Type | Description | Default value |
 | ------------- | ------------- | ------------- | ------------- |
 | sType | `ImageSource` | Indicates the source of the image for the `source` argument | - |
-| source | `string` | Source of the image (URL or File depending on `imageType`) | - |
+| source | `string` | Source of the image (URL or File depending on `imageType`) If it's from file it searches for the given path in `src/IMG` | - |
 | height | `double?` | Height of the image | null |
 | width | `double?` | Width of the image | null |
 
