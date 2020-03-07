@@ -35,8 +35,8 @@ An image
 | ------------- | ------------- | ------------- | ------------- |
 | sType | `ImageSource` | Indicates the source of the image for the `source` argument | - |
 | source | `string` | Source of the image (URL or File depending on `imageType`) | - |
-| height | `double?` | Height of the image | null (= default) |
-| width | `double?` | Width of the image | null (= default) |
+| height | `double?` | Height of the image | null |
+| width | `double?` | Width of the image | null |
 
 ## GuiEmpty
 
