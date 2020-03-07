@@ -25,7 +25,7 @@ Example
 public static GuiElement[][] GuiElements = new GuiElement[][] 
     { 
         new GuiRow[] {new SomeElement(arguments), new SomeElement(arguments)},
-        new GuiRow[] {new SomeElement(arguments), new SomeElement(arguments)},
+        new GuiRow[] {new SomeElement(arguments), new SomeElement(arguments)}
     };
 ```
 
