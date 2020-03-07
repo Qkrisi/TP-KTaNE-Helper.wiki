@@ -27,4 +27,4 @@ public static GuiElement[][] GuiElements = new GuiElement[][]
     };
 ```
 
-In the rows every element should be any of the classes listed [here]()
+In the rows every element should be any of the classes listed [here](https://github.com/Qkrisi/TP-KTaNE-Helper/wiki/Command-Creator-Classes)
