@@ -12,7 +12,7 @@ The arguments are in giving order in the table
 | ImageSource | `enum` | Indicates what kind of source you use (`URL` of `File`) |
 | GuiBackgroundImage | `class` | Background image for usable classes that uses it <br> <table> <thead> <tr> <th>Argument name</th> <th>Type</th><th>Description</th></thead> </tr> <tr> <th>imageType</th><th>`ImageSource`</th><th>Indicates the source of the image for the `source` argument</th></tr> <tr><th>source</th><th>`string`</th><th>Source of the image (URL or File depending on `imageType`) If it's from file it searches for the given path in `src/IMG`</th></tr></table> |
 
-# Usable classes for creator elements
+# Usable classes as creator elements
 ## GuiButton
 
 A clickable button
