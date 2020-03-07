@@ -14,6 +14,9 @@ The arguments are in giving order in the table
 
 # Usable classes for creator elements
 ## GuiButton
+
+A clickable button
+
 | Argument | Type | Description | Default value |
 | ------------- | ------------- | ------------- | ------------- |
 | name | `string` | Name of the button control element (Can't be integer as string) | - |
@@ -23,3 +26,23 @@ The arguments are in giving order in the table
 | width | `double?` | Width of the button | null |
 | backgroundColor | `int[]` | The background color of the button in RGB (`new int[] { RValue, BValue, GValue }`) | null |
 | backgroundImage | `GuiBackgroundImage` | The background image of the button | null |
+
+## GuiImage
+
+An image
+
+| Argument | Type | Description | Default value |
+| ------------- | ------------- | ------------- | ------------- |
+| sType | `ImageSource` | Indicates the source of the image for the `source` argument | - |
+| source | `string` | Source of the image (URL or File depending on `imageType`) | - |
+| height | `double?` | Height of the image | null (= default) |
+| width | `double?` | Width of the image | null (= default) |
+
+## GuiEmpty
+
+A plain white image
+
+| Argument | Type | Description | Default value |
+| ------------- | ------------- | ------------- | ------------- |
+| height | `double` | Height of the element | - |
+| width | `double` | Width of the element | - |
