@@ -4,6 +4,8 @@ If an argument has a default value that means it's optional
 
 For arguments that have a default value of null, it means that that property of the gui element will have its default value
 
+The arguments are in giving order in the table
+
 # Argument objects
 | Name | Type | Descrtiption |
 | ------------- | ------------- | ------------- |
