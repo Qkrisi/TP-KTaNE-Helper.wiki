@@ -76,12 +76,16 @@ Not droppable (in itself)
 
 This one has 2 constructors
 
+### 1st option
+
 | Argument | Type | Description | Default value |
 | ------------- | ------------- | ------------- | ------------- |
 | Name | `string` | The name of the menu | - |
 | defaultValue | `string` | Text value selected by default | - |
 | Values | `string[]` | An array of text values able to be selected | - |
 | changeAction | `Action<string, string>` | A method with 2 `string` arguments that'll be called when the selection changes and the new one is not the default selection. The first argument will be the name of the dropdown menu and the second one will be the selected value. | - |
+
+### 2nd option
 
 | Argument | Type | Description | Default value |
 | ------------- | ------------- | ------------- | ------------- |
