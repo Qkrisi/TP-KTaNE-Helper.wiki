@@ -12,6 +12,8 @@ Interactive command creators are custom windows that can be accessed by selectin
 
 -Add a `GuiElements` variable to the class (see below for more information)
 
+-To change the current TP message modify the `TP.Message` variable
+
 -Add a dictionary entry to the dictionary that can be found in `src/CS/GUI/ModuleTypes` (called `ModuleTypeDict`) with a key of the module's name and a value of the type of the command creator (`typeof(CreatorClass)`)
 
 ## The `GuiElements` variable
