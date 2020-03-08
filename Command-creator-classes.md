@@ -17,11 +17,13 @@ The arguments are in giving order in the table
 
 A clickable button
 
+Not droppable
+
 | Argument | Type | Description | Default value |
 | ------------- | ------------- | ------------- | ------------- |
 | name | `string` | Name of the button control element (Can't be integer as string) | - |
 | text | `string` | The text that appears on the button | - |
-| ClickEvent | `Action` or `Action<string>` | The method that should be called when the button gets clicked. It can either be a `void` with no arguments or a `void` with a `string` argument that will be the name of the button that called the method. | - |
+| ClickEvent | `Action` or `Action<string>` | The method that should be called when the button gets clicked. It can either be a method with no arguments or a method with a `string` argument that'll be the name of the button that called it. | - |
 | height | `double?` | Height of the button | null |
 | width | `double?` | Width of the button | null |
 | backgroundColor | `int[]` | The background color of the button in RGB (`new int[] { RValue, BValue, GValue }`) | null |
@@ -30,6 +32,8 @@ A clickable button
 ## GuiImage
 
 An image
+
+Droppable
 
 | Argument | Type | Description | Default value |
 | ------------- | ------------- | ------------- | ------------- |
@@ -42,7 +46,46 @@ An image
 
 A plain white image
 
+Droppable
+
 | Argument | Type | Description | Default value |
 | ------------- | ------------- | ------------- | ------------- |
 | height | `double` | Height of the element | - |
 | width | `double` | Width of the element | - |
+
+## GuiText
+
+A Text block
+
+Droppable
+
+| Argument | Type | Description | Default value |
+| ------------- | ------------- | ------------- | ------------- |
+| text | `string` | The text that will appear | - | 
+| fontSize | `double?` | The size of the text | null |
+| textColor | `int[]` | The color of the text in RGB (`new int[] { RValue, BValue, GValue }`) | null |
+| height | `double?` | Height of the textblock | null |
+| width | `double?` | Width of the textblock | null |
+
+## GuiDroppable
+
+A dropdown menu
+
+Not droppable (in itself)
+
+This one has 2 constructors
+
+| Argument | Type | Description | Default value |
+| ------------- | ------------- | ------------- | ------------- |
+| Name | `string` | The name of the menu | - |
+| defaultValue | `string` | Text value selected by default | - |
+| Values | `string[]` | An array of text values able to be selected | - |
+| changeAction | `Action<string, string>` | A method with 2 `string` arguments that'll be called when the selection changes and the new one is not the default selection. The first argument will be the name of the dropdown menu and the second one will be the selected value. | - |
+
+| Argument | Type | Description | Default value |
+| ------------- | ------------- | ------------- | ------------- |
+| Name | `string` | The name of the menu | - |
+| defaultValue | `GuiDroppableRow[]` | An array of droppable elements that will appear by default in a row as a selection | - |
+| Values | `GuiDroppable[][]` | A two-dimensional array of droppable elements that will appear in the menu as separate rows each inner array. Each inner array has a type of `GuiDroppableRow[]` | - |` |
+| valueNames | `string[]` | The name of each selection in `Values` (Should be the same length) | - |
+| changeAction | `Action<string, string>` | A method with 2 `string` arguments that'll be called when the selection changes and the new one is not the default selection. The first argument will be the name of the dropdown menu and the second one will be the selected value (defined in `valueNames`). | - |
