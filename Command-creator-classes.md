@@ -27,6 +27,7 @@ Not droppable
 | height | `double?` | Height of the button | null |
 | width | `double?` | Width of the button | null |
 | backgroundColor | `int[]` | The background color of the button in RGB (`new int[] { RValue, BValue, GValue }`) | null |
+| textColor | `int[]` | The button's text color in RGB (`new int[] { RValue, BValue, GValue }`) | null |
 | backgroundImage | `GuiBackgroundImage` | The background image of the button | null |
 
 ## GuiImage
