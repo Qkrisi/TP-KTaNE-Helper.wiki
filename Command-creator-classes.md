@@ -108,7 +108,7 @@ Not droppable
 | name | `string` | The name of the element | - |
 | text | `string` | The text that appears next to the box | - |
 | _checked | `bool` | If true the box will be checked by default, otherwise it won't | - |
-| changeAction | `Action<bool>` or `Action<string, bool>` | Will be called when the box changes state. The bool value will be true if it's cheked and false if not. The string value will be the name of the checkbox. | - |
+| changeAction | `Action<bool>` or `Action<string, bool>` | Will be called when the box changes state. The `bool` value will be true if it's cheked and false if not. The `string` value will be the name of the checkbox. | - |
 | height | `double?` | The height of the element | null |
 | width | `double?` | The width of the element | null |
 | textColor | `int[]` | The color of the text in RGB (`new int[] { RValue, BValue, GValue }`) | null |
