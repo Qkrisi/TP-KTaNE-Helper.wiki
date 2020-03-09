@@ -6,6 +6,8 @@ For arguments that have a default value of null, it means that that property of 
 
 The arguments are in giving order in the table
 
+Every Gui class has a `GuiElement` property which returns the control element that it creates.
+
 # Argument objects
 | Name | Type | Descrtiption |
 | ------------- | ------------- | ------------- |
@@ -94,3 +96,19 @@ This one has 2 constructors
 | Values | `GuiDroppable[][]` | A two-dimensional array of droppable elements that will appear in the menu as separate rows each inner array. Each inner array has a type of `GuiDroppableRow[]` | - |` |
 | valueNames | `string[]` | The name of each selection in `Values` (Should be the same length) | - |
 | changeAction | `Action<string, string>` | A method with 2 `string` arguments that'll be called when the selection changes and the new one is not the default selection. The first argument will be the name of the dropdown menu and the second one will be the selected value (defined in `valueNames`). | - |
+
+## GuiCheckbox
+
+A box you can put a tick in (a.k.a check it) or remove it
+
+Not droppable
+
+| Argument | Type | Description | Default value |
+| ------------- | ------------- | ------------- | ------------- |
+| name | `string` | The name of the element | - |
+| text | `string` | The text that appears next to the box | - |
+| _checked | `bool` | If true the box will be checked by default, otherwise it won't | - |
+| changeAction | `Action<bool>` or `Action<string, bool>` | Will be called when the box changes state. The bool value will be true if it's cheked and false if not. The string value will be the name of the checkbox. | - |
+| height | `double?` | The height of the element | null |
+| width | `double?` | The width of the element | null |
+| textColor | `int[]` | The color of the text in RGB (`new int[] { RValue, BValue, GValue }`) | null |
