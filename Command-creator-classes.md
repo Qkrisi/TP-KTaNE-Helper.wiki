@@ -48,7 +48,7 @@ Droppable
 
 ## GuiEmpty
 
-A plain white image
+A plain white image (Currently working weird :( )
 
 Droppable
 
