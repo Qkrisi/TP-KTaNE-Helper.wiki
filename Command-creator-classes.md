@@ -28,6 +28,7 @@ Not droppable
 | ClickEvent | `Action` or `Action<string>` | The method that should be called when the button gets clicked. It can either be a method with no arguments or a method with a `string` argument that'll be the name of the button that called it. | - |
 | height | `double?` | Height of the button | null |
 | width | `double?` | Width of the button | null |
+| rotation | `double?` | Rotation in degrees around the center of the button (Clockwise) | null |
 | backgroundColor | `int[]` | The background color of the button in RGB (`new int[] { RValue, BValue, GValue }`) | null |
 | textColor | `int[]` | The button's text color in RGB (`new int[] { RValue, BValue, GValue }`) | null |
 | backgroundImage | `GuiBackgroundImage` | The background image of the button | null |
