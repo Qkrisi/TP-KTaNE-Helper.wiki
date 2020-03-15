@@ -195,7 +195,7 @@ Not droppable
 | maximum | `int?` | The maximum value of the box | null |
 | format | UpDownFormats | The formatting type of the box | UpDownFormats.General |
 | increment | `int` | The value that gets added / subtracted from the box when one of the buttons is pressed | 1 |
-| allowSpin | `bool` | If false arrow buttons will be disabled | true |
+| allowSpin | `bool` | If false, arrow buttons will be disabled | true |
 | watermark | `string` | A grey text that appears in the box when it has no value | "" |
 | height | `double?` | The height of the element | null |
 | width | `double?` | The width of the element | null |
