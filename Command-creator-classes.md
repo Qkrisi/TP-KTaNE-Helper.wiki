@@ -19,6 +19,8 @@ Every Gui class has a `GuiElement` property which returns the control element th
 
 Each of these classes have a `Show()` method that shows the element and a `Hide(bool Render)` method that hides the element but reserves the space for it if the `Render`boolean is true.
 
+Every space in the `name` arguments of these classes will be converted underscores
+
 ## GuiButton
 
 A clickable button
