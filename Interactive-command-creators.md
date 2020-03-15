@@ -16,7 +16,7 @@ Interactive command creators are custom windows that can be accessed by selectin
 
 -Add a `GuiElements` variable to the class (see below for more information)
 
--To change the current TP message modify the `TP.Message` variable (You can use `TP.AppendToMessage(string msg)` to append the `msg` parameter to the message) (You can get the module ID (integer) (if you want it for some reason) with `TP.moduleID`)
+-To change the current TP message modify the `TP.Message` variable (You can use `TP.AppendToMessage(string msg)` to append the `msg` parameter to the message) (You can get the module ID (integer) (if you need it for some reason) with `TP.moduleID`)
 
 -A "Done" button will appear at the bottom of the screen that will close the creator but if you want to close it before the user clicks it (for ex. a custom finalize button) you can call the `TP.Done()` method
 
