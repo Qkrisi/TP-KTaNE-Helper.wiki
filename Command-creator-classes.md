@@ -16,6 +16,9 @@ Every Gui class has a `GuiElement` property which returns the control element th
 | UpDownFormats | `enum` | Used by `GuiUpDown` (Will be only visible in the element not in it's variables) <br> <table> <thead> <tr> <th> Enum element </th> <th> Description </th> </tr> </thead> <tr> <th> Currency </th> <th> The currency depending on your region will be attached to the Value </th> </tr> <tr> <th> FixedPoint </th> <th>A <a href="https://en.wikipedia.org/wiki/Fixed-point_arithmetic">fixed point</a></th></tr><tr><th> General </th> <th> Just a number :P </th> </tr> <tr> <th> Number </th> <th> A number formatted by thousands separator </th> </tr> <tr> <th> Percent </th> <th> A perentage (With a percentage sign) </th> </tr> </table>
 
 # Usable classes as creator elements
+
+Each of these classes have a `Show()` method that shows the element and a `Hide(bool Render)` method that hides the element but reserves the space for it if the `Render`boolean is true.
+
 ## GuiButton
 
 A clickable button
