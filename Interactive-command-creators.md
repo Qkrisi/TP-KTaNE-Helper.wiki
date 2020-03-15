@@ -8,6 +8,8 @@ Interactive command creators are custom windows that can be accessed by selectin
 
 -Add a **static** class to the file with it's name being the name of the module
 
+**Each of the variables mentioned below should be `public` (and `static`) and should be fields!**
+
 -(optional) Add a `defaultMessage` variable (string) that the creator will set the tp message to by default when the it's initialised. If this variable doesn't present it'll be " ". (You don't need to add any reference to the ID, just the message)
 
 -(optional) Add a method called `Init` that will be called when the creator gets initialised. (It can be used for ex. setting default variables)
@@ -18,7 +20,9 @@ Interactive command creators are custom windows that can be accessed by selectin
 
 -A "Done" button will appear at the bottom of the screen that will close the creator but if you want to close it before the user clicks it (for ex. a custom finalize button) you can call the `TP.Done()` method
 
--(optional) Add a method called `DoneOverride` that will get called when the `Done` button is pressed **before** closing the screen (You don't need to add `TP.Done()` to it)
+-(optional) You can change the text of the "Done" button by declaring a `string` variable called ˙DoneTextOverride`
+
+-(optional) Add a method called `DoneOverride` that will get called when the "Done" button is pressed **before** closing the screen (You don't need to add `TP.Done()` to it)
 
 -Add a dictionary entry to the dictionary that can be found in `src/CS/GUI/ModuleTypes` (called `ModuleTypeDict`) with a key of the module's name and a value of the type of the command creator (`typeof(CreatorClass)`)
 
