@@ -80,7 +80,7 @@ Droppable
 | height | `double?` | Height of the textblock | null |
 | width | `double?` | Width of the textblock | null |
 
-## GuiDroppable
+## GuiDropdown
 
 A dropdown menu
 
@@ -109,6 +109,12 @@ This one has 2 constructors
 | valueNames | `string[]` | The name of each selection in `Values` (Should be the same length) | - |
 | changeAction | `Action<string, string>` | A method with 2 `string` arguments that'll be called when the selection changes and the new one is not the default selection. The first argument will be the name of the dropdown menu and the second one will be the selected value (defined in `valueNames`). | - |
 
+### Properties
+
+| Property name | Type | Value |
+| ------------- | ------------- | ------------- |
+| Selected | `string` | (read only) The name of the selected item |
+
 ## GuiCheckbox
 
 A box you can put a tick in (a.k.a check it) or remove it
@@ -126,3 +132,9 @@ Not droppable
 | height | `double?` | The height of the element | null |
 | width | `double?` | The width of the element | null |
 | textColor | `int[]` | The color of the text in RGB (`new int[] { RValue, BValue, GValue }`) | null |
+
+### Properties
+
+| Property name | Type | Value |
+| ------------- | ------------- | ------------- |
+| isChecked | `bool` | Gets or sets the state of the checkbox. True if selected, false if not. |
