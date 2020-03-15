@@ -56,7 +56,7 @@ Droppable
 
 ## GuiEmpty
 
-A plain white image (Currently doesn't really work as it should but I'm willing to fix it)
+A plain white element separator
 
 Droppable
 
