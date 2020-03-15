@@ -177,7 +177,7 @@ Not droppable
 
 | Property name | Type | Value |
 | ------------- | ------------- | ------------- |
-| isChecked | `bool` | Gets or sets the state of the checkbox. True if selected, false if not. |
+| isChecked | `bool` | The state of the checkbox. True if selected, false if not. |
 
 ## GuiUpDown
 
