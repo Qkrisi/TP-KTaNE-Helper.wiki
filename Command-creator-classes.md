@@ -13,6 +13,7 @@ Every Gui class has a `GuiElement` property which returns the control element th
 | ------------- | ------------- | ------------- |
 | ImageSource | `enum` | Indicates what kind of source you use (`URL` of `File`) |
 | GuiBackgroundImage | `class` | Background image for usable classes that uses it <br> <table> <thead> <tr> <th>Argument name</th> <th>Type</th><th>Description</th></thead> </tr> <tr> <th>imageType</th><th>`ImageSource`</th><th>Indicates the source of the image for the `source` argument</th></tr> <tr><th>source</th><th>`string`</th><th>Source of the image (URL or File depending on `imageType`) If it's from file it searches for the given path in `src/IMG`</th></tr></table> |
+| UpDownFormats | `enum` | Used by `GuiUpDown` (Will be only visible in the element not in it's variables) <br> <table> <thead> <tr> <th> Enum element </th> <th> Description </th> </tr> </thead> <tr> <th> Currency </th> <th> The currency depending on your region will be attached to the Value </th> </tr> <tr> <th> FixedPoint </th> <th>A <a href="https://en.wikipedia.org/wiki/Fixed-point_arithmetic">fixed point</a></th></tr><tr><th> General </th> <th> Just a number :P </th> </tr> <tr> <th> Number </th> <th> A number formatted by thousands separator </th> </tr> <tr> <th> Percent </th> <th> A perentage (With a percentage sign) </th> </tr> </table>
 
 # Usable classes as creator elements
 ## GuiButton
@@ -20,6 +21,8 @@ Every Gui class has a `GuiElement` property which returns the control element th
 A clickable button
 
 Not droppable
+
+### Arguments
 
 | Argument | Type | Description | Default value |
 | ------------- | ------------- | ------------- | ------------- |
@@ -39,6 +42,8 @@ An image
 
 Droppable
 
+### Arguments
+
 | Argument | Type | Description | Default value |
 | ------------- | ------------- | ------------- | ------------- |
 | sType | `ImageSource` | Indicates the source of the image for the `source` argument | - |
@@ -52,6 +57,8 @@ A plain white image (Currently doesn't really work as it should but I'm willing 
 
 Droppable
 
+### Arguments
+
 | Argument | Type | Description | Default value |
 | ------------- | ------------- | ------------- | ------------- |
 | height | `double` | Height of the element | - |
@@ -62,6 +69,8 @@ Droppable
 A Text block
 
 Droppable
+
+### Arguments
 
 | Argument | Type | Description | Default value |
 | ------------- | ------------- | ------------- | ------------- |
@@ -76,6 +85,8 @@ Droppable
 A dropdown menu
 
 Not droppable (in itself)
+
+### Arguments
 
 This one has 2 constructors
 
@@ -103,6 +114,8 @@ This one has 2 constructors
 A box you can put a tick in (a.k.a check it) or remove it
 
 Not droppable
+
+### Arguments
 
 | Argument | Type | Description | Default value |
 | ------------- | ------------- | ------------- | ------------- |
