@@ -18,6 +18,8 @@ Interactive command creators are custom windows that can be accessed by selectin
 
 -A "Done" button will appear at the bottom of the screen that will close the creator but if you want to close it before the user clicks it (for ex. a custom finalize button) you can call the `TP.Done()` method
 
+-(optional) Add a method called `DoneOverride` that will get called when the `Done` button is pressed **before** closing the screen (You don't need to add `TP.Done()` to it)
+
 -Add a dictionary entry to the dictionary that can be found in `src/CS/GUI/ModuleTypes` (called `ModuleTypeDict`) with a key of the module's name and a value of the type of the command creator (`typeof(CreatorClass)`)
 
 ## The `GuiElements` variable
