@@ -83,6 +83,45 @@ Droppable
 | height | `double?` | Height of the textblock | null |
 | width | `double?` | Width of the textblock | null |
 
+## GuiTextBox
+
+A box the user can write into.
+
+Not droppable
+
+### Arguments
+
+### 1st option
+
+| Argument | Type | Description | Default value |
+| ------------- | ------------- | ------------- | ------------- |
+| changeAction | `Action<string>` | Gets called when the text in the box is changed. The `string` value is the new text. | - |
+| text | `string` | The text that is in the box by default | "" |
+| fontSize | `double?` | The font size of the box | null |
+| backgroundColor | `int[]` | The background color of the box in RGB (`new int[] { RValue, BValue, GValue }`) | null |
+| textColor | `int[]` | The color of the text that appears in the box in RGB (`new int[] { RValue, BValue, GValue }`) | null |
+| height | `double?` | The height of the box | null |
+| width  | `double?` | The width of the box | null |
+
+### 2nd option
+
+| Argument | Type | Description | Default value |
+| ------------- | ------------- | ------------- | ------------- |
+| name | `string` | The name of the box | - |
+| changeAction | `Action<string, string>` | Gets called when the text in the box is changed. The first parameter is the name of the box and the second parameter is the new text. | - |
+| text | `string` | The text that is in the box by default | "" |
+| fontSize | `double?` | The font size of the box | null |
+| backgroundColor | `int[]` | The background color of the box in RGB (`new int[] { RValue, BValue, GValue }`) | null |
+| textColor | `int[]` | The color of the text that appears in the box in RGB (`new int[] { RValue, BValue, GValue }`) | null |
+| height | `double?` | The height of the box | null |
+| width  | `double?` | The width of the box | null |
+
+### Properties
+
+| Property name | Type | Value |
+| ------------- | ------------- | ------------- |
+| Text | `string` | The text in the box |
+
 ## GuiDropdown
 
 A dropdown menu
@@ -90,8 +129,6 @@ A dropdown menu
 Not droppable (in itself)
 
 ### Arguments
-
-This one has 2 constructors
 
 ### 1st option
 
@@ -116,7 +153,7 @@ This one has 2 constructors
 
 | Property name | Type | Value |
 | ------------- | ------------- | ------------- |
-| Selected | `string` | (read only) The name of the selected item |
+| Selected | `string` | (read only) The name of the selected item (The default value for the 2nd option is the name of the dropdown) |
 
 ## GuiCheckbox
 
@@ -141,3 +178,29 @@ Not droppable
 | Property name | Type | Value |
 | ------------- | ------------- | ------------- |
 | isChecked | `bool` | Gets or sets the state of the checkbox. True if selected, false if not. |
+
+## GuiUpDown
+
+A number-only textbox that has an up and a down arrow next to it modifying the value.
+
+Not droppable
+
+### Arguments
+| Argument | Type | Description | Default value |
+| ------------- | ------------- | ------------- | ------------- |
+| name | `string` | The name of the element | - |
+| changeAction | `Action<string, int>` or `Action<int>` | Gets called when the box changes value. The `string` value is the name of the element, the `int` value is the new value. | - |
+| defaultValue | `int?` | The default value of the box | null |
+| minimum | `int?` | The minimum value of the box | null |
+| maximum | `int?` | The maximum value of the box | null |
+| format | UpDownFormats | The formatting type of the box | UpDownFormats.General |
+| increment | `int` | The value that gets added / subtracted from the box when one of the buttons is pressed | 1 |
+| allowSpin | `bool` | If true looping will be enabled | true |
+| watermark | `string` | A grey text that appears in the box when it has no value | "" |
+| height | `double?` | The height of the element | null |
+| width | `double?` | The width of the element | null |
+
+### Properties
+| Property name | Type | Value |
+| ------------- | ------------- | ------------- |
+| Value | `int?` | The value that is in the box (null if nothing is present) |
