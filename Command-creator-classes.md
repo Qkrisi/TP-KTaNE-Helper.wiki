@@ -19,6 +19,8 @@ Every Gui class has a `GuiElement` property which returns the control element th
 
 Each of these classes have a `Show()` method that shows the element and a `Hide(bool Render)` method that hides the element but reserves the space for it if the `Render`boolean is true.
 
+Strings have 2 extension methods called `ShowElement()` and `HideElement(bool Render)` which calls the `Show()` and `Hide(Render)` methods for the element whose name equals to the string you called it on. If there's no such element, nothing will happen.
+
 Every space in the `name` arguments of these classes will be converted underscores
 
 ## GuiButton
