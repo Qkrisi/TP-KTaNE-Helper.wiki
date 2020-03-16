@@ -22,7 +22,7 @@ Interactive command creators are custom windows that can be accessed by selectin
 
 -(optional) You can change the text of the "Done" button by declaring a `string` variable called ˙DoneTextOverride`
 
--(optional) You can change the text of the "Send after done" checkbox by declaring a `string` variable called `CheckboxOverride` (The text will look like this: "Send after <CheckboxOverride>")
+-(optional) You can change the text of the "Send after done" checkbox by declaring a `string` variable called `CheckboxOverride` (The text will look like this: "Send after {CheckboxOverride}")
 
 -(optional) Add a method called `DoneOverride` that will get called when the "Done" button is pressed **before** closing the screen (You don't need to add `TP.Done()` to it)
 
