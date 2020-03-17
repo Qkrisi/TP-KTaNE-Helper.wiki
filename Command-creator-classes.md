@@ -149,6 +149,7 @@ Not droppable (in itself)
 | ------------- | ------------- | ------------- | ------------- |
 | Name | `string` | The name of the menu | - |
 | defaultValue | `GuiDroppableRow[]` | An array of droppable elements that will appear by default in a row as a selection | - |
+| defaultValueName | `string` | The name of the default value | - |
 | Values | `GuiDroppable[][]` | A two-dimensional array of droppable elements that will appear in the menu as separate rows each inner array. Each inner array has a type of `GuiDroppableRow[]` | - |` |
 | valueNames | `string[]` | The name of each selection in `Values` (Should be the same length) | - |
 | changeAction | `Action<string, string>` | A method with 2 `string` arguments that'll be called when the selection changes and the new one is not the default selection. The first argument will be the name of the dropdown menu and the second one will be the selected value (defined in `valueNames`). | - |
