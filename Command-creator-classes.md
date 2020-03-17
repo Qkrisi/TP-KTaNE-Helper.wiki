@@ -99,6 +99,7 @@ Not droppable
 
 | Argument | Type | Description | Default value |
 | ------------- | ------------- | ------------- | ------------- |
+| watermark | `string` | A grey text that appears in the box when it has no value | - |
 | changeAction | `Action<string>` | Gets called when the text in the box is changed. The `string` value is the new text. | - |
 | text | `string` | The text that is in the box by default | "" |
 | fontSize | `double?` | The font size of the box | null |
@@ -112,6 +113,7 @@ Not droppable
 | Argument | Type | Description | Default value |
 | ------------- | ------------- | ------------- | ------------- |
 | name | `string` | The name of the box | - |
+| watermark | `string` | A grey text that appears in the box when it has no value | - |
 | changeAction | `Action<string, string>` | Gets called when the text in the box is changed. The first parameter is the name of the box and the second parameter is the new text. | - |
 | text | `string` | The text that is in the box by default | "" |
 | fontSize | `double?` | The font size of the box | null |
