@@ -162,6 +162,12 @@ Not droppable (in itself)
 | ------------- | ------------- | ------------- |
 | Selected | `string` | (read only) The name of the selected item (The default value for the 2nd option is the name of the dropdown) |
 
+### Methods
+
+| Method name | Arguments | Description |
+| ------------- | ------------- | ------------- |
+| SetDefault | - | Sets the dropdown to its default value. |
+
 ## GuiCheckbox
 
 A box you can put a tick in (a.k.a check it) or remove it
